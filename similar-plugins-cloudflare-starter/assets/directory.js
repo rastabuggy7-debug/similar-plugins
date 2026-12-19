@@ -35,8 +35,8 @@ const tools = [
     "category": "AI Assistants & Chat",
     "description": "Microsoft's AI assistant for chat, web answers, writing, image creation and Microsoft 365 productivity workflows.",
     "url": "https://copilot.microsoft.com/",
-    "verification": "Active; official product and individual pricing pages checked 2026-12-19. Uganda-specific paid price not verified.",
-    "pricing": "Free version available. Paid Microsoft consumer bundles and prices vary by country; a US individual price is not a verified Uganda price. Check local Microsoft checkout.",
+    "verification": "Active; official product and individual pricing pages checked 2026-12-19.",
+    "pricing": "Free version available. Paid Microsoft consumer bundles vary by country; US page showed an individual plan starting at US$6.99/month. Uganda price not verified.",
     "sourceUrl": "https://www.microsoft.com/en/copilot/pricing/individuals",
     "lastChecked": "2026-12-19"
   },
@@ -56,18 +56,18 @@ const tools = [
     "description": "Multi-model AI chat service for using different AI models and community-created bots in one interface.",
     "url": "https://poe.com/",
     "verification": "Active; official subscription plans page checked 2026-12-19.",
-    "pricing": "Free tier available; paid subscriptions use message-point tiers. Price varies by region and billing channel; check the official subscription page.",
+    "pricing": "Free tier available; paid subscriptions use message-point tiers. Price varies by region and billing channel; check official subscription page.",
     "sourceUrl": "https://poe.com/subscription_plans",
     "lastChecked": "2026-12-19"
   },
   {
-    "name": "Mistral Vibe",
+    "name": "Mistral Le Chat",
     "category": "AI Assistants & Chat",
-    "description": "Mistral's AI assistant, now branded Mistral Vibe, for conversational AI, research, connected tools and coding-agent workflows.",
-    "url": "https://chat.mistral.ai/",
-    "verification": "Active; renamed from Le Chat to Mistral Vibe. Official product and pricing pages checked 2026-12-19.",
-    "pricing": "Free plan; Pro US$14.99/month and Team US$24.99/user/month on the official pricing page. Taxes and regional prices may differ.",
-    "sourceUrl": "https://mistral.ai/pricing/",
+    "description": "Mistral's assistant has been renamed Vibe; it combines conversational AI, research, connected tools and coding-agent workflows.",
+    "url": "https://mistral.ai/products/vibe/",
+    "verification": "Active; renamed to Mistral Vibe; official product and pricing page checked 2026-12-19.",
+    "pricing": "Free plan; Pro US$14.99/month and Team US$24.99/user/month on the listed page, before applicable taxes. Product name is now Mistral Vibe (formerly Le Chat).",
+    "sourceUrl": "https://mistral.ai/products/vibe/",
     "lastChecked": "2026-12-19"
   },
   {
@@ -76,8 +76,8 @@ const tools = [
     "description": "Meta's assistant for questions, research, image creation and everyday tasks, integrated with Meta apps and available on web and mobile where supported.",
     "url": "https://www.meta.ai/",
     "verification": "Active; official Meta AI product and FAQ checked 2026-12-19. Availability and features vary by region.",
-    "pricing": "Free everyday use; Meta has tested paid access for some higher-compute features. No standard public subscription price verified.",
-    "sourceUrl": "https://ai.meta.com/meta-ai/",
+    "pricing": "Free everyday use; Meta says paid access is being tested for some higher-compute features. No standard public subscription price verified.",
+    "sourceUrl": "https://ai.meta.com/meta-ai/assistant/",
     "lastChecked": "2026-12-19"
   },
   {
@@ -85,19 +85,19 @@ const tools = [
     "category": "AI Assistants & Chat",
     "description": "AI search and assistant platform with web-grounded chat, research modes, model selection and specialist agents.",
     "url": "https://you.com/",
-    "verification": "Active; official product checked 2026-12-19. Consumer subscription prices were not reliably verified; API pricing is separate.",
-    "pricing": "Free access may be available with usage limits. Check the official account checkout for current consumer subscription prices; do not confuse API prices with chat subscriptions.",
-    "sourceUrl": "https://you.com/",
+    "verification": "Active; official product, plans and support pages checked 2026-12-19.",
+    "pricing": "Free plan; official plans page has listed Pro at US$15/month billed annually and Team at US$25/month billed annually. Confirm current checkout pricing.",
+    "sourceUrl": "https://home.you.com/plans-cyber-week",
     "lastChecked": "2026-12-19"
   },
   {
     "name": "Pi",
     "category": "AI Assistants & Chat",
     "description": "Inflection's personal AI assistant for conversational support, voice conversations, brainstorming, learning and everyday planning.",
-    "url": "https://hey.pi.ai/",
-    "verification": "Active; official Pi product and support pages checked 2026-12-19.",
-    "pricing": "No public consumer subscription price confirmed on the official product pages checked. Verify any offers in the app.",
-    "sourceUrl": "https://pi.ai/support",
+    "url": "https://pi.ai/",
+    "verification": "Active; official Pi product and help pages checked 2026-12-19.",
+    "pricing": "No public subscription price confirmed on the official product page; verify in the app for any regional offers.",
+    "sourceUrl": "https://hey.pi.ai/",
     "lastChecked": "2026-12-19"
   },
   {
@@ -105,8 +105,8 @@ const tools = [
     "category": "AI Assistants & Chat",
     "description": "Character-based conversational AI platform for chatting with user-created and official AI characters.",
     "url": "https://character.ai/",
-    "verification": "Active; official subscription page checked 2026-12-19. Plan names, offers and regional prices may vary.",
-    "pricing": "Free tier; c.ai+ annual plan listed at US$94.99/year on the official subscription page. Other offers and monthly pricing may vary by region and checkout.",
+    "verification": "Active; official subscription and product announcements checked 2026-12-19.",
+    "pricing": "Free messaging tier; c.ai lite listed at US$4.99/month and c.ai+ annual plan at US$94.99/year on official pages. Regional offers may vary.",
     "sourceUrl": "https://character.ai/subscribe",
     "lastChecked": "2026-12-19"
   },
@@ -115,8 +115,8 @@ const tools = [
     "category": "AI Assistants & Chat",
     "description": "Hugging Face chat interface for trying and comparing available open-source AI models. Service continuity should be checked because an earlier official notice announced a closure, while the current page is reachable.",
     "url": "https://huggingface.co/chat/",
-    "verification": "Requires review: the current page may be reachable, but an earlier official notice announced a closure. Service continuity is not established; do not label Active until reconfirmed.",
-    "pricing": "No separate current subscription price verified. Availability and model access depend on the current Hugging Face service.",
+    "verification": "Status requires review: current page is reachable, but an official 2025 notice announced a closure. Do not label unconditionally active until confirmed.",
+    "pricing": "No separate paid plan price verified for HuggingChat; access and model availability may depend on current Hugging Face services.",
     "sourceUrl": "https://huggingface.co/spaces/huggingchat/chat-ui/discussions/747",
     "lastChecked": "2026-12-19"
   },
@@ -124,9 +124,9 @@ const tools = [
     "name": "Phind",
     "category": "AI Assistants & Chat",
     "description": "AI-powered search and question-answering tool historically focused on technical and developer questions.",
-    "url": "https://www.phind.com/",
-    "verification": "Unverified: current operating status and official product availability were not confirmed on 2026-12-19. Recheck before recommending.",
-    "pricing": "Current official pricing not verified. Do not display a paid price until confirmed.",
+    "url": "",
+    "verification": "Not verified; official current product page and operating status not confirmed 2026-12-19.",
+    "pricing": "Not verified; current official product status and pricing could not be confirmed in this research pass.",
     "sourceUrl": "https://www.phind.com/",
     "lastChecked": "2026-12-19"
   },
@@ -171,12 +171,12 @@ const tools = [
     "lastChecked": "2026-12-19"
   },
   {
-    "name": "Duck.ai",
+    "name": "DuckDuckGo AI Chat",
     "category": "AI Assistants & Chat",
-    "description": "DuckDuckGo's privacy-focused AI chat service for using selected third-party models, with privacy protections built into the experience.",
+    "description": "Now called Duck.ai: privacy-focused chat with third-party AI models, with conversations anonymized by DuckDuckGo.",
     "url": "https://duck.ai/",
-    "verification": "Active; current product name is Duck.ai. Official DuckDuckGo help page checked 2026-12-19.",
-    "pricing": "Free model access is available. Additional models are included with DuckDuckGo subscription bundles; prices and availability vary by country. Check official checkout.",
+    "verification": "Active; product name and included models checked on official DuckDuckGo help pages 2026-12-19.",
+    "pricing": "Free model access; additional models are included with DuckDuckGo Plus and Pro subscriptions. US subscription prices are US$9.99/month and US$19.99/month, bundled with other services.",
     "sourceUrl": "https://duckduckgo.com/duckduckgo-help-pages/duckai",
     "lastChecked": "2026-12-19"
   },
@@ -185,9 +185,9 @@ const tools = [
     "category": "AI Assistants & Chat",
     "description": "Moonshot AI assistant with web search, deep reasoning, multimodal input and long-context conversations.",
     "url": "https://www.kimi.com/",
-    "verification": "Active; official international membership pricing page checked 2026-12-19. Annual plans are billed upfront and regional eligibility may vary.",
-    "pricing": "International plans listed: Plus US$19/month or US$180/year; Pro US$39/month or US$372/year; Max US$99/month or US$948/year; Ultra US$199/month or US$1,908/year. Annual totals are charged upfront; confirm availability in your region.",
-    "sourceUrl": "https://www.kimi.ai/help/membership/membership-pricing",
+    "verification": "Active; official Kimi help centre product overview checked 2026-12-19.",
+    "pricing": "No standard consumer subscription price confirmed in the official overview checked; verify current in-app or regional offers.",
+    "sourceUrl": "https://www.kimi.com/en/help/new-user-guide/overview",
     "lastChecked": "2026-12-19"
   },
   {
@@ -195,8 +195,8 @@ const tools = [
     "category": "AI Assistants & Chat",
     "description": "Alternate name for Qwen/Tongyi Qianwen, the same Alibaba AI assistant listed above. This is a duplicate directory entry and should eventually be merged into Qwen Chat.",
     "url": "https://qwen.ai/",
-    "verification": "Duplicate alias of Qwen Chat (Tongyi Qianwen), not a separate product. Merge this entry into Qwen Chat or replace it with a distinct tool to avoid duplicate listings.",
-    "pricing": "Duplicate of Qwen Chat; do not count or present as a separate product.",
+    "verification": "Active product; duplicate alias confirmed on official Qwen pages 2026-12-19. Recommend merging with Qwen Chat.",
+    "pricing": "Free to use on the official Qwen product page; API usage is separate. Duplicate of Qwen Chat, not a separate product listing.",
     "sourceUrl": "https://qwen.ai/",
     "lastChecked": "2026-12-19"
   },
@@ -205,8 +205,8 @@ const tools = [
     "category": "AI Assistants & Chat",
     "description": "Reka is currently positioned as an AI research lab and enterprise model, video and data infrastructure provider, rather than a general-purpose consumer chat assistant.",
     "url": "https://reka.ai/",
-    "verification": "Active AI company and platform; category fit needs review because the current offering is primarily research, models and enterprise infrastructure rather than a general consumer chat assistant.",
-    "pricing": "No public consumer chat subscription price verified; enterprise and API access are contact-led.",
+    "verification": "Active company and AI platform; category fit changed. Official site checked 2026-12-19.",
+    "pricing": "No public consumer chat pricing; enterprise and API access are demo/contact-led.",
     "sourceUrl": "https://reka.ai/",
     "lastChecked": "2026-12-19"
   },
@@ -235,18 +235,18 @@ const tools = [
     "category": "AI Assistants & Chat",
     "description": "Google-powered learning helper that provides visual explanations and learning resources across school subjects.",
     "url": "https://socratic.com/",
-    "verification": "Official website is reachable, but current app availability and support status are not fully confirmed. Mark as needs review rather than unconditionally Active.",
-    "pricing": "No current public price verified. Check app availability and regional support before recommending.",
+    "verification": "Official Socratic website is reachable; current app availability and support status not fully confirmed 2026-12-19.",
+    "pricing": "No public price listed on the official Socratic page checked; app and regional availability should be verified before use.",
     "sourceUrl": "https://socratic.com/",
     "lastChecked": "2026-12-19"
   },
   {
-    "name": "Elicit",
+    "name": "Elicit Assistant",
     "category": "AI Assistants & Chat",
-    "description": "AI research assistant for searching academic literature, synthesizing evidence, reviewing papers and producing cited research outputs.",
+    "description": "Elicit's AI research assistant for searching academic literature, synthesizing evidence, reviewing papers and producing cited research outputs.",
     "url": "https://elicit.com/",
-    "verification": "Active; current product is positioned as Elicit Research Agent. Official product and pricing pages checked 2026-12-19.",
-    "pricing": "Basic free; Plus US$11/user/month, Pro US$39/user/month and Scale US$89/user/month on annual billing as listed by Elicit. Enterprise pricing is custom.",
+    "verification": "Active; current product positioning is Elicit Research Agent; official product and pricing pages checked 2026-12-19.",
+    "pricing": "Basic free; Plus US$11/user/month, Pro US$39/user/month and Scale US$89/user/month on annual billing as listed on the official pricing page. Enterprise custom.",
     "sourceUrl": "https://elicit.com/pricing",
     "lastChecked": "2026-12-19"
   },
@@ -256,7 +256,7 @@ const tools = [
     "description": "All-in-one AI assistant combining multiple models for chat, writing, translation, research, document and browser tasks.",
     "url": "https://monica.im/en",
     "verification": "Active; official product and pricing pages checked 2026-12-19.",
-    "pricing": "Free tier; official pricing page lists annual-billing monthly equivalents of about US$8.30 (Pro), US$16.60 (Max) and US$82.90 (Ultra). Prices and promotions can change; check checkout.",
+    "pricing": "Free tier; official pricing page lists Pro about US$8.30/month, Max about US$16.60/month and Ultra about US$82.90/month with annual billing. Promotional prices can change.",
     "sourceUrl": "https://monica.im/pricing",
     "lastChecked": "2026-12-19"
   },
@@ -266,7 +266,7 @@ const tools = [
     "description": "Document-focused AI chat tool for asking questions about PDFs and other supported files, summarizing documents and tracing answers to source passages.",
     "url": "https://www.chatpdf.com/",
     "verification": "Active; official product and FAQ checked 2026-12-19.",
-    "pricing": "Free plan allows analysis of up to 2 documents per day; Plus offers unlimited document analysis. A current numeric Plus price was not confirmed on the official site.",
+    "pricing": "Free plan allows limited daily document analysis; ChatPDF Plus is available, but a current numeric price was not confirmed on the official page checked.",
     "sourceUrl": "https://www.chatpdf.com/",
     "lastChecked": "2026-12-19"
   },
@@ -276,7 +276,7 @@ const tools = [
     "description": "AI document assistant for chatting with, summarizing and extracting information from PDFs; also offers a website chatbot trained on supplied sources.",
     "url": "https://askyourpdf.com/",
     "verification": "Active; official product and pricing pages checked 2026-12-19.",
-    "pricing": "Free plan; Premium US$11.99/month and Pro US$14.99/month with annual billing. Monthly billing is listed at US$14.99 (Premium) and US$19.99 (Pro); Enterprise custom. Confirm checkout terms.",
+    "pricing": "Free plan; Premium US$11.99/month and Pro US$14.99/month with annual billing on the official pricing page; Enterprise custom.",
     "sourceUrl": "https://askyourpdf.com/pricing",
     "lastChecked": "2026-12-19"
   },
@@ -286,7 +286,7 @@ const tools = [
     "description": "AI coding and developer assistant with chat, code generation, model access and agent-oriented developer tools.",
     "url": "https://www.blackbox.ai/",
     "verification": "Active; official product and pricing pages checked 2026-12-19.",
-    "pricing": "Official pricing information includes enterprise token-based/custom arrangements; a standard consumer subscription price was not reliably confirmed. Check the current pricing page.",
+    "pricing": "Enterprise pricing is custom and usage-based; standard consumer plan pricing was not verified in this research pass.",
     "sourceUrl": "https://www.blackbox.ai/pricing",
     "lastChecked": "2026-12-19"
   },
@@ -296,7 +296,7 @@ const tools = [
     "description": "Multi-model AI chat interface for using different language models, with web search and conversation tools.",
     "url": "https://t3.chat/",
     "verification": "Active; official FAQ and terms pages checked 2026-12-19.",
-    "pricing": "Current numeric subscription pricing was not verified from the official FAQ. Check the live plan/checkout page before displaying a price.",
+    "pricing": "Free use is available up to stated usage limits; extra resources may require payment. Current numeric prices are shown in account settings and were not verified publicly.",
     "sourceUrl": "https://t3.chat/faq",
     "lastChecked": "2026-12-19"
   },
@@ -573,212 +573,302 @@ const tools = [
   {
     "name": "Grammarly",
     "category": "Writing & Content",
-    "description": "Explore Grammarly for writing & content workflows. Check the provider's website for current features, availability and pricing.",
-    "url": "",
-    "verification": "Official link and current details need verification"
+    "description": "AI-powered writing assistant for grammar, spelling, tone, clarity and rewriting across apps. Free plan available; Grammarly Pro is listed at US$12/member/month billed annually or US$30 monthly on the US pricing page. Regional checkout pricing may differ.",
+    "url": "https://www.grammarly.com/",
+    "verification": "Official product and pricing checked 2026-12-19; active.",
+    "pricing": "Free; Pro US$12/member/month billed annually or US$30 monthly (US pricing; regional prices may differ).",
+    "sourceUrl": "https://www.grammarly.com/pro",
+    "lastChecked": "2026-12-19"
   },
   {
     "name": "Jasper",
     "category": "Writing & Content",
-    "description": "Explore Jasper for writing & content workflows. Check the provider's website for current features, availability and pricing.",
-    "url": "",
-    "verification": "Official link and current details need verification"
+    "description": "AI content platform for marketing teams, with brand voice, campaign workflows and content generation. Check the official pricing page for current plan availability and regional billing.",
+    "url": "https://www.jasper.ai/",
+    "verification": "Official product link identified; pricing requires checkout verification.",
+    "pricing": "Paid plans; current price not independently verified in this audit. Check official pricing.",
+    "sourceUrl": "https://www.jasper.ai/pricing",
+    "lastChecked": "2026-12-19"
   },
   {
     "name": "Copy.ai",
     "category": "Writing & Content",
-    "description": "Explore Copy.ai for writing & content workflows. Check the provider's website for current features, availability and pricing.",
-    "url": "",
-    "verification": "Official link and current details need verification"
+    "description": "AI-powered go-to-market platform with team chat, content workflows and business automation. The official page lists Chat at US$29/month or US$24/month billed annually for five seats; larger plans are substantially more expensive.",
+    "url": "https://www.copy.ai/",
+    "verification": "Official product and pricing checked 2026-12-19; active.",
+    "pricing": "Chat: US$29/month or US$24/month billed annually (5 seats); higher plans from US$1,000/month on official page.",
+    "sourceUrl": "https://www.copy.ai/prices",
+    "lastChecked": "2026-12-19"
   },
   {
     "name": "Writesonic",
     "category": "Writing & Content",
-    "description": "Explore Writesonic for writing & content workflows. Check the provider's website for current features, availability and pricing.",
-    "url": "",
-    "verification": "Official link and current details need verification"
+    "description": "AI search visibility and content platform for tracking brand presence in AI answers, SEO research and content workflows. Current official plans are positioned around AI search visibility, not simply a general-purpose AI writer.",
+    "url": "https://writesonic.com/",
+    "verification": "Official product and pricing checked 2026-12-19; product positioning has shifted toward AI search visibility.",
+    "pricing": "Essentials starts at US$79/month billed annually; Pro US$199 and Scale US$399/month billed annually (official page; plan details can change).",
+    "sourceUrl": "https://writesonic.com/pricing",
+    "lastChecked": "2026-12-19"
   },
   {
     "name": "Rytr",
     "category": "Writing & Content",
-    "description": "Explore Rytr for writing & content workflows. Check the provider's website for current features, availability and pricing.",
-    "url": "",
-    "verification": "Official link and current details need verification"
+    "description": "AI writing assistant for short-form content, emails, marketing copy and rewriting, with a free monthly allowance and paid tiers.",
+    "url": "https://rytr.me/",
+    "verification": "Official product and pricing checked 2026-12-19; active.",
+    "pricing": "Free plan; Lite US$9/month, Personal US$19/month and Pro US$49/month on official pricing page; billing options may vary.",
+    "sourceUrl": "https://rytr.me/pricing",
+    "lastChecked": "2026-12-19"
   },
   {
     "name": "QuillBot",
     "category": "Writing & Content",
-    "description": "Explore QuillBot for writing & content workflows. Check the provider's website for current features, availability and pricing.",
-    "url": "",
-    "verification": "Official link and current details need verification"
+    "description": "Writing suite with paraphrasing, grammar checking, summarization, plagiarism checking and AI detection features. Free usage is limited; Premium expands access.",
+    "url": "https://quillbot.com/",
+    "verification": "Official product and pricing checked 2026-12-19; active.",
+    "pricing": "Free plan; Premium shown at US$8.33/month billed annually on official page. Monthly price may differ.",
+    "sourceUrl": "https://quillbot.com/premium",
+    "lastChecked": "2026-12-19"
   },
   {
     "name": "Wordtune",
     "category": "Writing & Content",
-    "description": "Explore Wordtune for writing & content workflows. Check the provider's website for current features, availability and pricing.",
-    "url": "",
-    "verification": "Official link and current details need verification"
+    "description": "AI writing and reading assistant for rewriting, proofreading, tone changes, summaries and improving clarity. A limited free plan is available.",
+    "url": "https://www.wordtune.com/",
+    "verification": "Official product checked 2026-12-19; active. Numeric paid price not fixed in this listing.",
+    "pricing": "Free plan; paid plan prices vary by billing period and are shown on official checkout/pricing page.",
+    "sourceUrl": "https://www.wordtune.com/",
+    "lastChecked": "2026-12-19"
   },
   {
     "name": "Sudowrite",
     "category": "Writing & Content",
-    "description": "Explore Sudowrite for writing & content workflows. Check the provider's website for current features, availability and pricing.",
-    "url": "",
-    "verification": "Official link and current details need verification"
+    "description": "AI writing partner designed for fiction writers, supporting brainstorming, drafting, scene expansion, revision and story continuity.",
+    "url": "https://www.sudowrite.com/",
+    "verification": "Official product link identified; current plan price needs direct checkout verification.",
+    "pricing": "Paid credit-based plans and trial/introductory access; verify current prices and credit limits on official pricing page.",
+    "sourceUrl": "https://www.sudowrite.com/pricing",
+    "lastChecked": "2026-12-19"
   },
   {
     "name": "Anyword",
     "category": "Writing & Content",
-    "description": "Explore Anyword for writing & content workflows. Check the provider's website for current features, availability and pricing.",
-    "url": "",
-    "verification": "Official link and current details need verification"
+    "description": "AI marketing copy platform with brand voice tools and performance prediction features for ads, landing pages and campaigns.",
+    "url": "https://www.anyword.com/",
+    "verification": "Official product link identified; check current pricing and trial terms.",
+    "pricing": "Paid plans and trial availability; current numeric price not independently verified in this audit.",
+    "sourceUrl": "https://www.anyword.com/pricing",
+    "lastChecked": "2026-12-19"
   },
   {
     "name": "Writer",
     "category": "Writing & Content",
-    "description": "Explore Writer for writing & content workflows. Check the provider's website for current features, availability and pricing.",
-    "url": "",
-    "verification": "Official link and current details need verification"
+    "description": "Enterprise generative AI platform for governed, on-brand business content and AI workflows, rather than only a personal writing assistant.",
+    "url": "https://writer.com/",
+    "verification": "Official product link identified; active enterprise platform.",
+    "pricing": "Enterprise-oriented; pricing may require contacting sales. No public self-serve price confirmed.",
+    "sourceUrl": "https://writer.com/",
+    "lastChecked": "2026-12-19"
   },
   {
     "name": "ProWritingAid",
     "category": "Writing & Content",
-    "description": "Explore ProWritingAid for writing & content workflows. Check the provider's website for current features, availability and pricing.",
-    "url": "",
-    "verification": "Official link and current details need verification"
+    "description": "Writing and editing toolkit for grammar, style, readability and long-form manuscript feedback, especially for authors. Free account has limited editing and rephrasing use.",
+    "url": "https://prowritingaid.com/",
+    "verification": "Official product checked 2026-12-19; active.",
+    "pricing": "Free limited plan; paid Premium and Premium Pro plans. Confirm current prices on official pricing page.",
+    "sourceUrl": "https://prowritingaid.com/pricing",
+    "lastChecked": "2026-12-19"
   },
   {
     "name": "LanguageTool",
     "category": "Writing & Content",
-    "description": "Explore LanguageTool for writing & content workflows. Check the provider's website for current features, availability and pricing.",
-    "url": "",
-    "verification": "Official link and current details need verification"
+    "description": "Grammar, spelling, punctuation and style checker supporting multiple languages, with browser and office integrations. Free and Premium options are available.",
+    "url": "https://languagetool.org/",
+    "verification": "Official product and plan types checked 2026-12-19; active. Exact current price not reliably displayed in source.",
+    "pricing": "Free plan; Premium pricing depends on billing interval, region and VAT. Check official pricing page.",
+    "sourceUrl": "https://languagetool.org/premium",
+    "lastChecked": "2026-12-19"
   },
   {
     "name": "Hemingway Editor",
     "category": "Writing & Content",
-    "description": "Explore Hemingway Editor for writing & content workflows. Check the provider's website for current features, availability and pricing.",
-    "url": "",
-    "verification": "Official link and current details need verification"
+    "description": "Readability and editing tool that highlights complex sentences, passive voice and hard-to-read wording; paid features add AI editing assistance.",
+    "url": "https://hemingwayapp.com/",
+    "verification": "Official product link identified; current plan price requires verification.",
+    "pricing": "Free web editor; paid Editor Plus plan. Verify current price and usage limits on official site.",
+    "sourceUrl": "https://hemingwayapp.com/",
+    "lastChecked": "2026-12-19"
   },
   {
     "name": "Lex",
     "category": "Writing & Content",
-    "description": "Explore Lex for writing & content workflows. Check the provider's website for current features, availability and pricing.",
-    "url": "",
-    "verification": "Official link and current details need verification"
+    "description": "AI-assisted document editor for drafting and revising text. Availability for new accounts and current product status should be confirmed before relying on it.",
+    "url": "https://lex.page/",
+    "verification": "Requires review: product access and new-account availability not confirmed.",
+    "pricing": "Current plans and new-user availability not confirmed in this audit.",
+    "sourceUrl": "https://lex.page/",
+    "lastChecked": "2026-12-19"
   },
   {
     "name": "HyperWrite",
     "category": "Writing & Content",
-    "description": "Explore HyperWrite for writing & content workflows. Check the provider's website for current features, availability and pricing.",
-    "url": "",
-    "verification": "Official link and current details need verification"
+    "description": "AI writing assistant for drafting, rewriting, research support and browser-based writing workflows.",
+    "url": "https://www.hyperwriteai.com/",
+    "verification": "Official product link identified; verify current plans and availability.",
+    "pricing": "Free/limited access and paid plans may be offered; current numeric price not independently verified.",
+    "sourceUrl": "https://www.hyperwriteai.com/pricing",
+    "lastChecked": "2026-12-19"
   },
   {
     "name": "Jenni AI",
     "category": "Writing & Content",
-    "description": "Explore Jenni AI for writing & content workflows. Check the provider's website for current features, availability and pricing.",
-    "url": "",
-    "verification": "Official link and current details need verification"
+    "description": "AI writing assistant focused on academic writing, drafting, citations and research-paper workflows. Users should verify generated citations against original sources.",
+    "url": "https://jenni.ai/",
+    "verification": "Official product link identified; active product; check current pricing.",
+    "pricing": "Limited free usage and paid plans; current price not independently verified.",
+    "sourceUrl": "https://jenni.ai/pricing",
+    "lastChecked": "2026-12-19"
   },
   {
     "name": "INK",
     "category": "Writing & Content",
-    "description": "Explore INK for writing & content workflows. Check the provider's website for current features, availability and pricing.",
-    "url": "",
-    "verification": "Official link and current details need verification"
+    "description": "AI-assisted content and SEO platform for writing, optimization and marketing workflows. Confirm current product modules and plan availability on the official site.",
+    "url": "https://inkforall.com/",
+    "verification": "Official domain identified; exact current product and pricing scope needs review.",
+    "pricing": "Current public pricing not independently verified in this audit.",
+    "sourceUrl": "https://inkforall.com/",
+    "lastChecked": "2026-12-19"
   },
   {
     "name": "Frase",
     "category": "Writing & Content",
-    "description": "Explore Frase for writing & content workflows. Check the provider's website for current features, availability and pricing.",
-    "url": "",
-    "verification": "Official link and current details need verification"
+    "description": "SEO research and content platform combining content briefs, AI-assisted article creation, site audits and AI-search visibility features.",
+    "url": "https://www.frase.io/",
+    "verification": "Official product and pricing checked 2026-12-19; active.",
+    "pricing": "Starter listed at US$55/month equivalent billed annually (US$660/year); higher plans available. Prices shown are US billing-page rates.",
+    "sourceUrl": "https://www.frase.io/pricing",
+    "lastChecked": "2026-12-19"
   },
   {
     "name": "Scalenut",
     "category": "Writing & Content",
-    "description": "Explore Scalenut for writing & content workflows. Check the provider's website for current features, availability and pricing.",
-    "url": "",
-    "verification": "Official link and current details need verification"
+    "description": "AI-powered SEO and content marketing platform for keyword research, content planning, optimization and AI-assisted writing.",
+    "url": "https://www.scalenut.com/",
+    "verification": "Official product link identified; check current pricing and plan limits.",
+    "pricing": "Paid plans and trial offers; current price not independently verified in this audit.",
+    "sourceUrl": "https://www.scalenut.com/pricing",
+    "lastChecked": "2026-12-19"
   },
   {
     "name": "TextCortex",
     "category": "Writing & Content",
-    "description": "Explore TextCortex for writing & content workflows. Check the provider's website for current features, availability and pricing.",
-    "url": "",
-    "verification": "Official link and current details need verification"
+    "description": "AI assistant and agent platform for writing, knowledge bases, custom agents and workflow automation for individuals and teams.",
+    "url": "https://textcortex.com/",
+    "verification": "Official product and pricing checked 2026-12-19; active.",
+    "pricing": "Premium listed at US$23.99/user/month billed annually or US$29.99 monthly, before VAT; enterprise pricing by quote.",
+    "sourceUrl": "https://textcortex.com/pricing",
+    "lastChecked": "2026-12-19"
   },
   {
     "name": "Simplified",
     "category": "Writing & Content",
-    "description": "Explore Simplified for writing & content workflows. Check the provider's website for current features, availability and pricing.",
-    "url": "",
-    "verification": "Official link and current details need verification"
+    "description": "All-in-one content workspace combining AI writing, design, video and social media workflows for creators and teams.",
+    "url": "https://simplified.com/",
+    "verification": "Official product link identified; verify current pricing and feature limits.",
+    "pricing": "Free and paid tiers may be available; current plan prices not independently verified in this audit.",
+    "sourceUrl": "https://simplified.com/pricing",
+    "lastChecked": "2026-12-19"
   },
   {
     "name": "Peppertype",
     "category": "Writing & Content",
-    "description": "Explore Peppertype for writing & content workflows. Check the provider's website for current features, availability and pricing.",
-    "url": "",
-    "verification": "Official link and current details need verification"
+    "description": "Legacy Peppertype name associated with Pepper Content's content platform. Do not treat Peppertype as a separately verified current product without confirming its migration or availability.",
+    "url": "https://www.peppercontent.io/",
+    "verification": "Requires review: legacy product name; confirm whether it remains separately available or has been absorbed into Pepper Content.",
+    "pricing": "No standalone current Peppertype price confirmed.",
+    "sourceUrl": "https://www.peppercontent.io/",
+    "lastChecked": "2026-12-19"
   },
   {
     "name": "Narrato",
     "category": "Writing & Content",
-    "description": "Explore Narrato for writing & content workflows. Check the provider's website for current features, availability and pricing.",
-    "url": "",
-    "verification": "Official link and current details need verification"
+    "description": "AI content workspace for planning, creating, optimizing and managing marketing content, with workflow and team collaboration features.",
+    "url": "https://narrato.io/",
+    "verification": "Official product link identified; check current pricing and plan limits.",
+    "pricing": "Free trial and paid plans; current numeric prices not independently verified in this audit.",
+    "sourceUrl": "https://narrato.io/pricing",
+    "lastChecked": "2026-12-19"
   },
   {
     "name": "ContentBot",
     "category": "Writing & Content",
-    "description": "Explore ContentBot for writing & content workflows. Check the provider's website for current features, availability and pricing.",
-    "url": "",
-    "verification": "Official link and current details need verification"
+    "description": "AI content automation platform with blog writing, content workflows, imports and marketing copy tools. Official site describes both subscription and prepaid usage options.",
+    "url": "https://www.contentbot.ai/",
+    "verification": "Official product and pricing information checked 2026-12-19; active features shown on status page.",
+    "pricing": "Official site currently describes prepaid usage and a Starter plan from US$9/month; verify current checkout and word allowances.",
+    "sourceUrl": "https://www.contentbot.ai/",
+    "lastChecked": "2026-12-19"
   },
   {
     "name": "Article Forge",
     "category": "Writing & Content",
-    "description": "Explore Article Forge for writing & content workflows. Check the provider's website for current features, availability and pricing.",
-    "url": "",
-    "verification": "Official link and current details need verification"
+    "description": "AI article-generation platform for producing long-form SEO-oriented drafts. Review outputs carefully for factual accuracy, originality and search-engine policy compliance.",
+    "url": "https://articleforge.com/",
+    "verification": "Official product link identified; verify current pricing and terms.",
+    "pricing": "Paid subscription; current price not independently verified in this audit.",
+    "sourceUrl": "https://articleforge.com/pricing",
+    "lastChecked": "2026-12-19"
   },
   {
     "name": "ClosersCopy",
     "category": "Writing & Content",
-    "description": "Explore ClosersCopy for writing & content workflows. Check the provider's website for current features, availability and pricing.",
-    "url": "",
-    "verification": "Official link and current details need verification"
+    "description": "Copywriting software historically marketed for sales and marketing copy. Current service status, product updates and subscription availability require confirmation.",
+    "url": "https://www.closerscopy.com/",
+    "verification": "Requires review: current product status and official pricing not verified.",
+    "pricing": "Current pricing and service availability not confirmed.",
+    "sourceUrl": "https://www.closerscopy.com/",
+    "lastChecked": "2026-12-19"
   },
   {
     "name": "NovelAI",
     "category": "Writing & Content",
-    "description": "Explore NovelAI for writing & content workflows. Check the provider's website for current features, availability and pricing.",
-    "url": "",
-    "verification": "Official link and current details need verification"
+    "description": "Subscription-based creative writing and storytelling platform with AI-assisted fiction tools and optional image-generation features.",
+    "url": "https://novelai.net/",
+    "verification": "Official product link identified; current price not independently verified.",
+    "pricing": "Subscription tiers; confirm current prices, token/credit allowances and regional billing on official page.",
+    "sourceUrl": "https://novelai.net/",
+    "lastChecked": "2026-12-19"
   },
   {
     "name": "Smodin",
     "category": "Writing & Content",
-    "description": "Explore Smodin for writing & content workflows. Check the provider's website for current features, availability and pricing.",
-    "url": "",
-    "verification": "Official link and current details need verification"
+    "description": "AI writing and study-support suite with writing, rewriting, summarization, plagiarism checking and related text tools. Outputs should be reviewed and cited appropriately.",
+    "url": "https://smodin.io/",
+    "verification": "Official product and pricing checked 2026-12-19; active.",
+    "pricing": "Starter listed at US$10/month and Premium at US$16/month billed annually on official pricing page; monthly billing may differ.",
+    "sourceUrl": "https://smodin.io/pricing",
+    "lastChecked": "2026-12-19"
   },
   {
     "name": "WordHero",
     "category": "Writing & Content",
-    "description": "Explore WordHero for writing & content workflows. Check the provider's website for current features, availability and pricing.",
-    "url": "",
-    "verification": "Official link and current details need verification"
+    "description": "AI writing platform for marketing copy, blog content and other business-writing tasks. Confirm current features and subscription availability on the official site.",
+    "url": "https://wordhero.co/",
+    "verification": "Official domain identified; current plan details need verification.",
+    "pricing": "Current public pricing not independently verified in this audit.",
+    "sourceUrl": "https://wordhero.co/",
+    "lastChecked": "2026-12-19"
   },
   {
     "name": "Typefully",
     "category": "Writing & Content",
-    "description": "Explore Typefully for writing & content workflows. Check the provider's website for current features, availability and pricing.",
-    "url": "",
-    "verification": "Official link and current details need verification"
+    "description": "Writing and scheduling workspace for social posts and threads, with AI-assisted drafting and publishing workflows for supported social platforms.",
+    "url": "https://typefully.com/",
+    "verification": "Official product link identified; check current pricing and supported networks.",
+    "pricing": "Free and paid plans may be offered; check current pricing and platform limits on the official site.",
+    "sourceUrl": "https://typefully.com/pricing",
+    "lastChecked": "2026-12-19"
   },
   {
     "name": "Canva",
