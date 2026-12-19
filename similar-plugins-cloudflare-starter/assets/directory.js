@@ -573,512 +573,512 @@ const tools = [
   {
     "name": "Grammarly",
     "category": "Writing & Content",
-    "description": "AI-powered writing assistant for grammar, spelling, tone, clarity and rewriting across apps. Free plan available; Grammarly Pro is listed at US$12/member/month billed annually or US$30 monthly on the US pricing page. Regional checkout pricing may differ.",
-    "url": "https://www.grammarly.com/",
-    "verification": "Official product and pricing checked 2026-12-19; active.",
-    "pricing": "Free; Pro US$12/member/month billed annually or US$30 monthly (US pricing; regional prices may differ).",
-    "sourceUrl": "https://www.grammarly.com/pro",
-    "lastChecked": "2026-12-19"
+    "description": "Explore Grammarly for writing & content workflows. Check the provider's website for current features, availability and pricing.",
+    "url": "",
+    "verification": "Official link and current details need verification"
   },
   {
     "name": "Jasper",
     "category": "Writing & Content",
-    "description": "AI content platform for marketing teams, with brand voice, campaign workflows and content generation. Check the official pricing page for current plan availability and regional billing.",
-    "url": "https://www.jasper.ai/",
-    "verification": "Official product link identified; pricing requires checkout verification.",
-    "pricing": "Paid plans; current price not independently verified in this audit. Check official pricing.",
-    "sourceUrl": "https://www.jasper.ai/pricing",
-    "lastChecked": "2026-12-19"
+    "description": "Explore Jasper for writing & content workflows. Check the provider's website for current features, availability and pricing.",
+    "url": "",
+    "verification": "Official link and current details need verification"
   },
   {
     "name": "Copy.ai",
     "category": "Writing & Content",
-    "description": "AI-powered go-to-market platform with team chat, content workflows and business automation. The official page lists Chat at US$29/month or US$24/month billed annually for five seats; larger plans are substantially more expensive.",
-    "url": "https://www.copy.ai/",
-    "verification": "Official product and pricing checked 2026-12-19; active.",
-    "pricing": "Chat: US$29/month or US$24/month billed annually (5 seats); higher plans from US$1,000/month on official page.",
-    "sourceUrl": "https://www.copy.ai/prices",
-    "lastChecked": "2026-12-19"
+    "description": "Explore Copy.ai for writing & content workflows. Check the provider's website for current features, availability and pricing.",
+    "url": "",
+    "verification": "Official link and current details need verification"
   },
   {
     "name": "Writesonic",
     "category": "Writing & Content",
-    "description": "AI search visibility and content platform for tracking brand presence in AI answers, SEO research and content workflows. Current official plans are positioned around AI search visibility, not simply a general-purpose AI writer.",
-    "url": "https://writesonic.com/",
-    "verification": "Official product and pricing checked 2026-12-19; product positioning has shifted toward AI search visibility.",
-    "pricing": "Essentials starts at US$79/month billed annually; Pro US$199 and Scale US$399/month billed annually (official page; plan details can change).",
-    "sourceUrl": "https://writesonic.com/pricing",
-    "lastChecked": "2026-12-19"
+    "description": "Explore Writesonic for writing & content workflows. Check the provider's website for current features, availability and pricing.",
+    "url": "",
+    "verification": "Official link and current details need verification"
   },
   {
     "name": "Rytr",
     "category": "Writing & Content",
-    "description": "AI writing assistant for short-form content, emails, marketing copy and rewriting, with a free monthly allowance and paid tiers.",
-    "url": "https://rytr.me/",
-    "verification": "Official product and pricing checked 2026-12-19; active.",
-    "pricing": "Free plan; Lite US$9/month, Personal US$19/month and Pro US$49/month on official pricing page; billing options may vary.",
-    "sourceUrl": "https://rytr.me/pricing",
-    "lastChecked": "2026-12-19"
+    "description": "Explore Rytr for writing & content workflows. Check the provider's website for current features, availability and pricing.",
+    "url": "",
+    "verification": "Official link and current details need verification"
   },
   {
     "name": "QuillBot",
     "category": "Writing & Content",
-    "description": "Writing suite with paraphrasing, grammar checking, summarization, plagiarism checking and AI detection features. Free usage is limited; Premium expands access.",
-    "url": "https://quillbot.com/",
-    "verification": "Official product and pricing checked 2026-12-19; active.",
-    "pricing": "Free plan; Premium shown at US$8.33/month billed annually on official page. Monthly price may differ.",
-    "sourceUrl": "https://quillbot.com/premium",
-    "lastChecked": "2026-12-19"
+    "description": "Explore QuillBot for writing & content workflows. Check the provider's website for current features, availability and pricing.",
+    "url": "",
+    "verification": "Official link and current details need verification"
   },
   {
     "name": "Wordtune",
     "category": "Writing & Content",
-    "description": "AI writing and reading assistant for rewriting, proofreading, tone changes, summaries and improving clarity. A limited free plan is available.",
-    "url": "https://www.wordtune.com/",
-    "verification": "Official product checked 2026-12-19; active. Numeric paid price not fixed in this listing.",
-    "pricing": "Free plan; paid plan prices vary by billing period and are shown on official checkout/pricing page.",
-    "sourceUrl": "https://www.wordtune.com/",
-    "lastChecked": "2026-12-19"
+    "description": "Explore Wordtune for writing & content workflows. Check the provider's website for current features, availability and pricing.",
+    "url": "",
+    "verification": "Official link and current details need verification"
   },
   {
     "name": "Sudowrite",
     "category": "Writing & Content",
-    "description": "AI writing partner designed for fiction writers, supporting brainstorming, drafting, scene expansion, revision and story continuity.",
-    "url": "https://www.sudowrite.com/",
-    "verification": "Official product link identified; current plan price needs direct checkout verification.",
-    "pricing": "Paid credit-based plans and trial/introductory access; verify current prices and credit limits on official pricing page.",
-    "sourceUrl": "https://www.sudowrite.com/pricing",
-    "lastChecked": "2026-12-19"
+    "description": "Explore Sudowrite for writing & content workflows. Check the provider's website for current features, availability and pricing.",
+    "url": "",
+    "verification": "Official link and current details need verification"
   },
   {
     "name": "Anyword",
     "category": "Writing & Content",
-    "description": "AI marketing copy platform with brand voice tools and performance prediction features for ads, landing pages and campaigns.",
-    "url": "https://www.anyword.com/",
-    "verification": "Official product link identified; check current pricing and trial terms.",
-    "pricing": "Paid plans and trial availability; current numeric price not independently verified in this audit.",
-    "sourceUrl": "https://www.anyword.com/pricing",
-    "lastChecked": "2026-12-19"
+    "description": "Explore Anyword for writing & content workflows. Check the provider's website for current features, availability and pricing.",
+    "url": "",
+    "verification": "Official link and current details need verification"
   },
   {
     "name": "Writer",
     "category": "Writing & Content",
-    "description": "Enterprise generative AI platform for governed, on-brand business content and AI workflows, rather than only a personal writing assistant.",
-    "url": "https://writer.com/",
-    "verification": "Official product link identified; active enterprise platform.",
-    "pricing": "Enterprise-oriented; pricing may require contacting sales. No public self-serve price confirmed.",
-    "sourceUrl": "https://writer.com/",
-    "lastChecked": "2026-12-19"
+    "description": "Explore Writer for writing & content workflows. Check the provider's website for current features, availability and pricing.",
+    "url": "",
+    "verification": "Official link and current details need verification"
   },
   {
     "name": "ProWritingAid",
     "category": "Writing & Content",
-    "description": "Writing and editing toolkit for grammar, style, readability and long-form manuscript feedback, especially for authors. Free account has limited editing and rephrasing use.",
-    "url": "https://prowritingaid.com/",
-    "verification": "Official product checked 2026-12-19; active.",
-    "pricing": "Free limited plan; paid Premium and Premium Pro plans. Confirm current prices on official pricing page.",
-    "sourceUrl": "https://prowritingaid.com/pricing",
-    "lastChecked": "2026-12-19"
+    "description": "Explore ProWritingAid for writing & content workflows. Check the provider's website for current features, availability and pricing.",
+    "url": "",
+    "verification": "Official link and current details need verification"
   },
   {
     "name": "LanguageTool",
     "category": "Writing & Content",
-    "description": "Grammar, spelling, punctuation and style checker supporting multiple languages, with browser and office integrations. Free and Premium options are available.",
-    "url": "https://languagetool.org/",
-    "verification": "Official product and plan types checked 2026-12-19; active. Exact current price not reliably displayed in source.",
-    "pricing": "Free plan; Premium pricing depends on billing interval, region and VAT. Check official pricing page.",
-    "sourceUrl": "https://languagetool.org/premium",
-    "lastChecked": "2026-12-19"
+    "description": "Explore LanguageTool for writing & content workflows. Check the provider's website for current features, availability and pricing.",
+    "url": "",
+    "verification": "Official link and current details need verification"
   },
   {
     "name": "Hemingway Editor",
     "category": "Writing & Content",
-    "description": "Readability and editing tool that highlights complex sentences, passive voice and hard-to-read wording; paid features add AI editing assistance.",
-    "url": "https://hemingwayapp.com/",
-    "verification": "Official product link identified; current plan price requires verification.",
-    "pricing": "Free web editor; paid Editor Plus plan. Verify current price and usage limits on official site.",
-    "sourceUrl": "https://hemingwayapp.com/",
-    "lastChecked": "2026-12-19"
+    "description": "Explore Hemingway Editor for writing & content workflows. Check the provider's website for current features, availability and pricing.",
+    "url": "",
+    "verification": "Official link and current details need verification"
   },
   {
     "name": "Lex",
     "category": "Writing & Content",
-    "description": "AI-assisted document editor for drafting and revising text. Availability for new accounts and current product status should be confirmed before relying on it.",
-    "url": "https://lex.page/",
-    "verification": "Requires review: product access and new-account availability not confirmed.",
-    "pricing": "Current plans and new-user availability not confirmed in this audit.",
-    "sourceUrl": "https://lex.page/",
-    "lastChecked": "2026-12-19"
+    "description": "Explore Lex for writing & content workflows. Check the provider's website for current features, availability and pricing.",
+    "url": "",
+    "verification": "Official link and current details need verification"
   },
   {
     "name": "HyperWrite",
     "category": "Writing & Content",
-    "description": "AI writing assistant for drafting, rewriting, research support and browser-based writing workflows.",
-    "url": "https://www.hyperwriteai.com/",
-    "verification": "Official product link identified; verify current plans and availability.",
-    "pricing": "Free/limited access and paid plans may be offered; current numeric price not independently verified.",
-    "sourceUrl": "https://www.hyperwriteai.com/pricing",
-    "lastChecked": "2026-12-19"
+    "description": "Explore HyperWrite for writing & content workflows. Check the provider's website for current features, availability and pricing.",
+    "url": "",
+    "verification": "Official link and current details need verification"
   },
   {
     "name": "Jenni AI",
     "category": "Writing & Content",
-    "description": "AI writing assistant focused on academic writing, drafting, citations and research-paper workflows. Users should verify generated citations against original sources.",
-    "url": "https://jenni.ai/",
-    "verification": "Official product link identified; active product; check current pricing.",
-    "pricing": "Limited free usage and paid plans; current price not independently verified.",
-    "sourceUrl": "https://jenni.ai/pricing",
-    "lastChecked": "2026-12-19"
+    "description": "Explore Jenni AI for writing & content workflows. Check the provider's website for current features, availability and pricing.",
+    "url": "",
+    "verification": "Official link and current details need verification"
   },
   {
     "name": "INK",
     "category": "Writing & Content",
-    "description": "AI-assisted content and SEO platform for writing, optimization and marketing workflows. Confirm current product modules and plan availability on the official site.",
-    "url": "https://inkforall.com/",
-    "verification": "Official domain identified; exact current product and pricing scope needs review.",
-    "pricing": "Current public pricing not independently verified in this audit.",
-    "sourceUrl": "https://inkforall.com/",
-    "lastChecked": "2026-12-19"
+    "description": "Explore INK for writing & content workflows. Check the provider's website for current features, availability and pricing.",
+    "url": "",
+    "verification": "Official link and current details need verification"
   },
   {
     "name": "Frase",
     "category": "Writing & Content",
-    "description": "SEO research and content platform combining content briefs, AI-assisted article creation, site audits and AI-search visibility features.",
-    "url": "https://www.frase.io/",
-    "verification": "Official product and pricing checked 2026-12-19; active.",
-    "pricing": "Starter listed at US$55/month equivalent billed annually (US$660/year); higher plans available. Prices shown are US billing-page rates.",
-    "sourceUrl": "https://www.frase.io/pricing",
-    "lastChecked": "2026-12-19"
+    "description": "Explore Frase for writing & content workflows. Check the provider's website for current features, availability and pricing.",
+    "url": "",
+    "verification": "Official link and current details need verification"
   },
   {
     "name": "Scalenut",
     "category": "Writing & Content",
-    "description": "AI-powered SEO and content marketing platform for keyword research, content planning, optimization and AI-assisted writing.",
-    "url": "https://www.scalenut.com/",
-    "verification": "Official product link identified; check current pricing and plan limits.",
-    "pricing": "Paid plans and trial offers; current price not independently verified in this audit.",
-    "sourceUrl": "https://www.scalenut.com/pricing",
-    "lastChecked": "2026-12-19"
+    "description": "Explore Scalenut for writing & content workflows. Check the provider's website for current features, availability and pricing.",
+    "url": "",
+    "verification": "Official link and current details need verification"
   },
   {
     "name": "TextCortex",
     "category": "Writing & Content",
-    "description": "AI assistant and agent platform for writing, knowledge bases, custom agents and workflow automation for individuals and teams.",
-    "url": "https://textcortex.com/",
-    "verification": "Official product and pricing checked 2026-12-19; active.",
-    "pricing": "Premium listed at US$23.99/user/month billed annually or US$29.99 monthly, before VAT; enterprise pricing by quote.",
-    "sourceUrl": "https://textcortex.com/pricing",
-    "lastChecked": "2026-12-19"
+    "description": "Explore TextCortex for writing & content workflows. Check the provider's website for current features, availability and pricing.",
+    "url": "",
+    "verification": "Official link and current details need verification"
   },
   {
     "name": "Simplified",
     "category": "Writing & Content",
-    "description": "All-in-one content workspace combining AI writing, design, video and social media workflows for creators and teams.",
-    "url": "https://simplified.com/",
-    "verification": "Official product link identified; verify current pricing and feature limits.",
-    "pricing": "Free and paid tiers may be available; current plan prices not independently verified in this audit.",
-    "sourceUrl": "https://simplified.com/pricing",
-    "lastChecked": "2026-12-19"
+    "description": "Explore Simplified for writing & content workflows. Check the provider's website for current features, availability and pricing.",
+    "url": "",
+    "verification": "Official link and current details need verification"
   },
   {
     "name": "Peppertype",
     "category": "Writing & Content",
-    "description": "Legacy Peppertype name associated with Pepper Content's content platform. Do not treat Peppertype as a separately verified current product without confirming its migration or availability.",
-    "url": "https://www.peppercontent.io/",
-    "verification": "Requires review: legacy product name; confirm whether it remains separately available or has been absorbed into Pepper Content.",
-    "pricing": "No standalone current Peppertype price confirmed.",
-    "sourceUrl": "https://www.peppercontent.io/",
-    "lastChecked": "2026-12-19"
+    "description": "Explore Peppertype for writing & content workflows. Check the provider's website for current features, availability and pricing.",
+    "url": "",
+    "verification": "Official link and current details need verification"
   },
   {
     "name": "Narrato",
     "category": "Writing & Content",
-    "description": "AI content workspace for planning, creating, optimizing and managing marketing content, with workflow and team collaboration features.",
-    "url": "https://narrato.io/",
-    "verification": "Official product link identified; check current pricing and plan limits.",
-    "pricing": "Free trial and paid plans; current numeric prices not independently verified in this audit.",
-    "sourceUrl": "https://narrato.io/pricing",
-    "lastChecked": "2026-12-19"
+    "description": "Explore Narrato for writing & content workflows. Check the provider's website for current features, availability and pricing.",
+    "url": "",
+    "verification": "Official link and current details need verification"
   },
   {
     "name": "ContentBot",
     "category": "Writing & Content",
-    "description": "AI content automation platform with blog writing, content workflows, imports and marketing copy tools. Official site describes both subscription and prepaid usage options.",
-    "url": "https://www.contentbot.ai/",
-    "verification": "Official product and pricing information checked 2026-12-19; active features shown on status page.",
-    "pricing": "Official site currently describes prepaid usage and a Starter plan from US$9/month; verify current checkout and word allowances.",
-    "sourceUrl": "https://www.contentbot.ai/",
-    "lastChecked": "2026-12-19"
+    "description": "Explore ContentBot for writing & content workflows. Check the provider's website for current features, availability and pricing.",
+    "url": "",
+    "verification": "Official link and current details need verification"
   },
   {
     "name": "Article Forge",
     "category": "Writing & Content",
-    "description": "AI article-generation platform for producing long-form SEO-oriented drafts. Review outputs carefully for factual accuracy, originality and search-engine policy compliance.",
-    "url": "https://articleforge.com/",
-    "verification": "Official product link identified; verify current pricing and terms.",
-    "pricing": "Paid subscription; current price not independently verified in this audit.",
-    "sourceUrl": "https://articleforge.com/pricing",
-    "lastChecked": "2026-12-19"
+    "description": "Explore Article Forge for writing & content workflows. Check the provider's website for current features, availability and pricing.",
+    "url": "",
+    "verification": "Official link and current details need verification"
   },
   {
     "name": "ClosersCopy",
     "category": "Writing & Content",
-    "description": "Copywriting software historically marketed for sales and marketing copy. Current service status, product updates and subscription availability require confirmation.",
-    "url": "https://www.closerscopy.com/",
-    "verification": "Requires review: current product status and official pricing not verified.",
-    "pricing": "Current pricing and service availability not confirmed.",
-    "sourceUrl": "https://www.closerscopy.com/",
-    "lastChecked": "2026-12-19"
+    "description": "Explore ClosersCopy for writing & content workflows. Check the provider's website for current features, availability and pricing.",
+    "url": "",
+    "verification": "Official link and current details need verification"
   },
   {
     "name": "NovelAI",
     "category": "Writing & Content",
-    "description": "Subscription-based creative writing and storytelling platform with AI-assisted fiction tools and optional image-generation features.",
-    "url": "https://novelai.net/",
-    "verification": "Official product link identified; current price not independently verified.",
-    "pricing": "Subscription tiers; confirm current prices, token/credit allowances and regional billing on official page.",
-    "sourceUrl": "https://novelai.net/",
-    "lastChecked": "2026-12-19"
+    "description": "Explore NovelAI for writing & content workflows. Check the provider's website for current features, availability and pricing.",
+    "url": "",
+    "verification": "Official link and current details need verification"
   },
   {
     "name": "Smodin",
     "category": "Writing & Content",
-    "description": "AI writing and study-support suite with writing, rewriting, summarization, plagiarism checking and related text tools. Outputs should be reviewed and cited appropriately.",
-    "url": "https://smodin.io/",
-    "verification": "Official product and pricing checked 2026-12-19; active.",
-    "pricing": "Starter listed at US$10/month and Premium at US$16/month billed annually on official pricing page; monthly billing may differ.",
-    "sourceUrl": "https://smodin.io/pricing",
-    "lastChecked": "2026-12-19"
+    "description": "Explore Smodin for writing & content workflows. Check the provider's website for current features, availability and pricing.",
+    "url": "",
+    "verification": "Official link and current details need verification"
   },
   {
     "name": "WordHero",
     "category": "Writing & Content",
-    "description": "AI writing platform for marketing copy, blog content and other business-writing tasks. Confirm current features and subscription availability on the official site.",
-    "url": "https://wordhero.co/",
-    "verification": "Official domain identified; current plan details need verification.",
-    "pricing": "Current public pricing not independently verified in this audit.",
-    "sourceUrl": "https://wordhero.co/",
-    "lastChecked": "2026-12-19"
+    "description": "Explore WordHero for writing & content workflows. Check the provider's website for current features, availability and pricing.",
+    "url": "",
+    "verification": "Official link and current details need verification"
   },
   {
     "name": "Typefully",
     "category": "Writing & Content",
-    "description": "Writing and scheduling workspace for social posts and threads, with AI-assisted drafting and publishing workflows for supported social platforms.",
-    "url": "https://typefully.com/",
-    "verification": "Official product link identified; check current pricing and supported networks.",
-    "pricing": "Free and paid plans may be offered; check current pricing and platform limits on the official site.",
-    "sourceUrl": "https://typefully.com/pricing",
-    "lastChecked": "2026-12-19"
+    "description": "Explore Typefully for writing & content workflows. Check the provider's website for current features, availability and pricing.",
+    "url": "",
+    "verification": "Official link and current details need verification"
   },
   {
     "name": "Canva",
     "category": "Image & Design",
-    "description": "Explore Canva for image & design workflows. Check the provider's website for current features, availability and pricing.",
-    "url": "",
-    "verification": "Official link and current details need verification"
+    "description": "Visual design platform for presentations, social graphics, documents, video and AI-assisted design. Free plan available; Pro adds premium assets and expanded AI tools.",
+    "url": "https://www.canva.com/",
+    "verification": "Official product and pricing checked 2026-12-19; active.",
+    "pricing": "Free; US page lists Pro at US$18/month, with promotions and regional pricing varying.",
+    "sourceUrl": "https://www.canva.com/pricing/",
+    "lastChecked": "2026-12-19"
   },
   {
     "name": "Adobe Firefly",
     "category": "Image & Design",
-    "description": "Explore Adobe Firefly for image & design workflows. Check the provider's website for current features, availability and pricing.",
-    "url": "",
-    "verification": "Official link and current details need verification"
+    "description": "Adobe generative AI tools for creating and editing images, video and design assets across Adobe workflows.",
+    "url": "https://firefly.adobe.com/",
+    "verification": "Official product link confirmed; verify current plan price and credits.",
+    "pricing": "Limited free access; paid plans and credits. Check regional checkout for current price.",
+    "sourceUrl": "https://www.adobe.com/products/firefly/plans.html",
+    "lastChecked": "2026-12-19"
   },
   {
     "name": "Midjourney",
     "category": "Image & Design",
-    "description": "Explore Midjourney for image & design workflows. Check the provider's website for current features, availability and pricing.",
-    "url": "",
-    "verification": "Official link and current details need verification"
+    "description": "AI image and video generation platform for stylized visual creation, prompt iteration and image references.",
+    "url": "https://www.midjourney.com/",
+    "verification": "Official plan prices checked 2026-12-19; active.",
+    "pricing": "Basic US$10/month, Standard US$30, Pro US$60, Mega US$120; annual billing discounts 20% (USD).",
+    "sourceUrl": "https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans",
+    "lastChecked": "2026-12-19"
   },
   {
-    "name": "DALL·E",
+    "name": "OpenAI Image Generation (formerly DALL·E)",
     "category": "Image & Design",
-    "description": "Explore DALL·E for image & design workflows. Check the provider's website for current features, availability and pricing.",
-    "url": "",
-    "verification": "Official link and current details need verification"
+    "description": "OpenAI image generation is available inside ChatGPT; DALL·E is no longer best represented as a separate standalone directory product. Access and limits depend on ChatGPT plan.",
+    "url": "https://chatgpt.com/",
+    "verification": "Renamed for current product positioning; active inside ChatGPT.",
+    "pricing": "Limited image creation on Free; higher limits on paid ChatGPT plans. No separate DALL·E subscription.",
+    "sourceUrl": "https://chatgpt.com/pricing",
+    "lastChecked": "2026-12-19"
   },
   {
     "name": "Leonardo AI",
     "category": "Image & Design",
-    "description": "Explore Leonardo AI for image & design workflows. Check the provider's website for current features, availability and pricing.",
-    "url": "",
-    "verification": "Official link and current details need verification"
+    "description": "AI creative platform for generating and editing images and video using multiple models, presets, personal models and creative tools.",
+    "url": "https://leonardo.ai/",
+    "verification": "Official product and pricing checked 2026-12-19; active.",
+    "pricing": "Free 150 Fast Tokens/day; Essential US$12/month, Premium US$30/month, Ultimate US$60/month (before tax).",
+    "sourceUrl": "https://leonardo.ai/pricing",
+    "lastChecked": "2026-12-19"
   },
   {
     "name": "Ideogram",
     "category": "Image & Design",
-    "description": "Explore Ideogram for image & design workflows. Check the provider's website for current features, availability and pricing.",
-    "url": "",
-    "verification": "Official link and current details need verification"
+    "description": "AI image generation platform useful for text in images, graphic layouts, posters, logos and image editing.",
+    "url": "https://ideogram.ai/",
+    "verification": "Official billing documentation checked 2026-12-19; free credits depend on eligibility.",
+    "pricing": "Pay-as-you-go; Plus US$20/month or US$15/month annual equivalent; Pro US$60 or US$42 annual equivalent; Team US$30/user or US$20/user annual equivalent.",
+    "sourceUrl": "https://docs.ideogram.ai/plans-and-billing/available-plans",
+    "lastChecked": "2026-12-19"
   },
   {
     "name": "FLUX",
     "category": "Image & Design",
-    "description": "Explore FLUX for image & design workflows. Check the provider's website for current features, availability and pricing.",
-    "url": "",
-    "verification": "Official link and current details need verification"
+    "description": "Family of image-generation models from Black Forest Labs, available through hosted services, APIs and model weights under different licenses. Not one single consumer editor.",
+    "url": "https://blackforestlabs.ai/",
+    "verification": "Official model provider identified; distinguish hosted API from third-party apps and open weights.",
+    "pricing": "API usage-based; model access and prices depend on endpoint/provider. Licensing differs by model.",
+    "sourceUrl": "https://blackforestlabs.ai/",
+    "lastChecked": "2026-12-19"
   },
   {
     "name": "Stable Diffusion",
     "category": "Image & Design",
-    "description": "Explore Stable Diffusion for image & design workflows. Check the provider's website for current features, availability and pricing.",
-    "url": "",
-    "verification": "Official link and current details need verification"
+    "description": "Open generative image model family from Stability AI. Can be used through hosted products, APIs or compatible local software; hardware needs and license terms vary.",
+    "url": "https://stability.ai/",
+    "verification": "Official provider identified; licensing and availability are model-specific.",
+    "pricing": "Some model weights are available under community licenses; hosted API and third-party services may charge.",
+    "sourceUrl": "https://stability.ai/",
+    "lastChecked": "2026-12-19"
   },
   {
     "name": "Playground AI",
     "category": "Image & Design",
-    "description": "Explore Playground AI for image & design workflows. Check the provider's website for current features, availability and pricing.",
-    "url": "",
-    "verification": "Official link and current details need verification"
+    "description": "Web-based visual design and AI image creation platform. Confirm current tools and account availability on the official site.",
+    "url": "https://playground.com/",
+    "verification": "Official domain identified; verify current feature set and pricing.",
+    "pricing": "Current public plan prices not independently verified.",
+    "sourceUrl": "https://playground.com/",
+    "lastChecked": "2026-12-19"
   },
   {
     "name": "Krea",
     "category": "Image & Design",
-    "description": "Explore Krea for image & design workflows. Check the provider's website for current features, availability and pricing.",
-    "url": "",
-    "verification": "Official link and current details need verification"
+    "description": "AI creative workspace for image and video generation, real-time editing, upscaling, 3D tools, model training and creative agents.",
+    "url": "https://www.krea.ai/",
+    "verification": "Official product and pricing checked 2026-12-19; active.",
+    "pricing": "Free 100 units/day; Basic US$9/month; Pro US$35/month; higher Max and Business plans. Annual discounts available.",
+    "sourceUrl": "https://www.krea.ai/pricing",
+    "lastChecked": "2026-12-19"
   },
   {
     "name": "Recraft",
     "category": "Image & Design",
-    "description": "Explore Recraft for image & design workflows. Check the provider's website for current features, availability and pricing.",
-    "url": "",
-    "verification": "Official link and current details need verification"
+    "description": "AI design tool for generating and editing raster images and vector artwork, including icons, illustrations and brand assets.",
+    "url": "https://www.recraft.ai/",
+    "verification": "Official product and pricing checked 2026-12-19; active.",
+    "pricing": "Free personal-use plan; Basic US$10/month billed annually; Pro US$16/month billed annually. Commercial rights differ by plan.",
+    "sourceUrl": "https://www.recraft.ai/pricing",
+    "lastChecked": "2026-12-19"
   },
   {
     "name": "Clipdrop",
     "category": "Image & Design",
-    "description": "Explore Clipdrop for image & design workflows. Check the provider's website for current features, availability and pricing.",
-    "url": "",
-    "verification": "Official link and current details need verification"
+    "description": "Suite of AI image tools for background removal, cleanup, relighting, uncropping and upscaling. Some tools may be integrated into other products.",
+    "url": "https://clipdrop.co/",
+    "verification": "Requires review: verify current standalone service and plan availability.",
+    "pricing": "Current standalone subscription pricing and availability not confirmed.",
+    "sourceUrl": "https://clipdrop.co/",
+    "lastChecked": "2026-12-19"
   },
   {
     "name": "PhotoRoom",
     "category": "Image & Design",
-    "description": "Explore PhotoRoom for image & design workflows. Check the provider's website for current features, availability and pricing.",
-    "url": "",
-    "verification": "Official link and current details need verification"
+    "description": "AI photo editor focused on product photography, background removal, product staging, batch editing and marketing visuals.",
+    "url": "https://www.photoroom.com/",
+    "verification": "Official product and pricing checked 2026-12-19; active.",
+    "pricing": "Free limited access; Pro US$7.50/month billed yearly, Max US$20.99 and Ultra US$82.50/month billed yearly (US page).",
+    "sourceUrl": "https://www.photoroom.com/pricing",
+    "lastChecked": "2026-12-19"
   },
   {
-    "name": "Remove.bg",
+    "name": "remove.bg",
     "category": "Image & Design",
-    "description": "Explore Remove.bg for image & design workflows. Check the provider's website for current features, availability and pricing.",
-    "url": "",
-    "verification": "Official link and current details need verification"
+    "description": "Background-removal service historically used to create transparent image cutouts. Current standalone availability requires confirmation; do not assume it remains separately supported.",
+    "url": "https://www.remove.bg/",
+    "verification": "Requires review: confirm current service status before marking active.",
+    "pricing": "Standalone pricing and service continuity not confirmed; check official notice before purchase.",
+    "sourceUrl": "https://www.remove.bg/",
+    "lastChecked": "2026-12-19"
   },
   {
     "name": "Figma",
     "category": "Image & Design",
-    "description": "Explore Figma for image & design workflows. Check the provider's website for current features, availability and pricing.",
-    "url": "",
-    "verification": "Official link and current details need verification"
+    "description": "Collaborative interface design and prototyping platform with design, whiteboarding, slides, developer handoff and AI-assisted features.",
+    "url": "https://www.figma.com/",
+    "verification": "Official product and pricing checked 2026-12-19; active.",
+    "pricing": "Starter free; Professional Full seat US$16/month on monthly billing (USD; seat type and billing interval affect price).",
+    "sourceUrl": "https://www.figma.com/pricing/",
+    "lastChecked": "2026-12-19"
   },
   {
     "name": "Penpot",
     "category": "Image & Design",
-    "description": "Explore Penpot for image & design workflows. Check the provider's website for current features, availability and pricing.",
-    "url": "",
-    "verification": "Official link and current details need verification"
+    "description": "Open-source collaborative design and prototyping platform for UI design, vector editing and developer handoff; cloud or self-hosted.",
+    "url": "https://penpot.app/",
+    "verification": "Official product confirmed; current cloud pricing not independently verified.",
+    "pricing": "Open-source self-hosting option; cloud and enterprise features may have separate pricing. Verify current cloud pricing.",
+    "sourceUrl": "https://penpot.app/",
+    "lastChecked": "2026-12-19"
   },
   {
     "name": "Framer",
     "category": "Image & Design",
-    "description": "Explore Framer for image & design workflows. Check the provider's website for current features, availability and pricing.",
-    "url": "",
-    "verification": "Official link and current details need verification"
+    "description": "Visual website design and publishing platform with responsive layouts, CMS, hosting, localization and AI-assisted site-building.",
+    "url": "https://www.framer.com/",
+    "verification": "Official product and pricing checked 2026-12-19; active.",
+    "pricing": "Free; Basic US$10/month and Pro US$30/month on annual billing (USD). Usage and extra editors may cost more.",
+    "sourceUrl": "https://www.framer.com/pricing/",
+    "lastChecked": "2026-12-19"
   },
   {
     "name": "Uizard",
     "category": "Image & Design",
-    "description": "Explore Uizard for image & design workflows. Check the provider's website for current features, availability and pricing.",
-    "url": "",
-    "verification": "Official link and current details need verification"
+    "description": "AI-powered UI design and prototyping tool that turns prompts, screenshots and sketches into editable app and website mockups.",
+    "url": "https://uizard.io/",
+    "verification": "Official product and pricing checked 2026-12-19; active.",
+    "pricing": "Free; Pro US$12/month and Business US$39/month billed annually; Enterprise custom.",
+    "sourceUrl": "https://uizard.io/pricing/",
+    "lastChecked": "2026-12-19"
   },
   {
     "name": "Galileo AI",
     "category": "Image & Design",
-    "description": "Explore Galileo AI for image & design workflows. Check the provider's website for current features, availability and pricing.",
-    "url": "",
-    "verification": "Official link and current details need verification"
+    "description": "AI-assisted interface-design product historically used to generate UI concepts from prompts. Current standalone availability and product direction need confirmation.",
+    "url": "https://www.usegalileo.ai/",
+    "verification": "Requires review: verify whether standalone product remains available or has transitioned.",
+    "pricing": "Current standalone pricing not confirmed.",
+    "sourceUrl": "https://www.usegalileo.ai/",
+    "lastChecked": "2026-12-19"
   },
   {
     "name": "Looka",
     "category": "Image & Design",
-    "description": "Explore Looka for image & design workflows. Check the provider's website for current features, availability and pricing.",
-    "url": "",
-    "verification": "Official link and current details need verification"
+    "description": "AI-assisted logo and brand identity maker for logo concepts, brand kits and business assets.",
+    "url": "https://looka.com/",
+    "verification": "Official product and pricing structure checked 2026-12-19; active.",
+    "pricing": "Free to create; downloads are paid. Brand Kit subscription and one-time logo packages; exact price depends on package and checkout.",
+    "sourceUrl": "https://looka.com/pricing/",
+    "lastChecked": "2026-12-19"
   },
   {
     "name": "Khroma",
     "category": "Image & Design",
-    "description": "Explore Khroma for image & design workflows. Check the provider's website for current features, availability and pricing.",
-    "url": "",
-    "verification": "Official link and current details need verification"
+    "description": "AI-assisted color tool that learns color preferences and generates searchable palettes for design projects.",
+    "url": "https://www.khroma.co/",
+    "verification": "Official domain identified; current service availability needs confirmation.",
+    "pricing": "No paid subscription price confirmed; check current access on official site.",
+    "sourceUrl": "https://www.khroma.co/",
+    "lastChecked": "2026-12-19"
   },
   {
     "name": "Coolors",
     "category": "Image & Design",
-    "description": "Explore Coolors for image & design workflows. Check the provider's website for current features, availability and pricing.",
-    "url": "",
-    "verification": "Official link and current details need verification"
+    "description": "Color palette generator and design utility for creating, saving and exploring color schemes, with contrast and visual asset tools.",
+    "url": "https://coolors.co/",
+    "verification": "Official product confirmed; current numeric price not included.",
+    "pricing": "Free tools available; Pro features and prices depend on billing and region. Check official upgrade page.",
+    "sourceUrl": "https://coolors.co/",
+    "lastChecked": "2026-12-19"
   },
   {
-    "name": "Autodraw",
+    "name": "AutoDraw",
     "category": "Image & Design",
-    "description": "Explore Autodraw for image & design workflows. Check the provider's website for current features, availability and pricing.",
-    "url": "",
-    "verification": "Official link and current details need verification"
+    "description": "Google browser drawing experiment that suggests polished icons and sketches as users draw. A lightweight tool, not a full design suite.",
+    "url": "https://www.autodraw.com/",
+    "verification": "Official Google experiment link identified; check browser availability.",
+    "pricing": "Free to use.",
+    "sourceUrl": "https://www.autodraw.com/",
+    "lastChecked": "2026-12-19"
   },
   {
     "name": "Microsoft Designer",
     "category": "Image & Design",
-    "description": "Explore Microsoft Designer for image & design workflows. Check the provider's website for current features, availability and pricing.",
-    "url": "",
-    "verification": "Official link and current details need verification"
+    "description": "Microsoft AI-assisted design app for creating and editing images, invitations, social graphics and visual content. Access varies by account, region and plan.",
+    "url": "https://designer.microsoft.com/",
+    "verification": "Official product link identified; access and limits vary.",
+    "pricing": "Limited free access; some features or higher usage may require a Microsoft subscription or credits.",
+    "sourceUrl": "https://designer.microsoft.com/",
+    "lastChecked": "2026-12-19"
   },
   {
     "name": "Pixlr",
     "category": "Image & Design",
-    "description": "Explore Pixlr for image & design workflows. Check the provider's website for current features, availability and pricing.",
-    "url": "",
-    "verification": "Official link and current details need verification"
+    "description": "Browser-based photo editor and design suite with AI image generation, editing, background removal, templates and creative tools.",
+    "url": "https://pixlr.com/",
+    "verification": "Official product and pricing checked 2026-12-19; active.",
+    "pricing": "Plus US$2.49/month, Premium US$9.99/month and Ultra US$24.99/month monthly billing; annual rates lower.",
+    "sourceUrl": "https://pixlr.com/pricing/",
+    "lastChecked": "2026-12-19"
   },
   {
     "name": "Photopea",
     "category": "Image & Design",
-    "description": "Explore Photopea for image & design workflows. Check the provider's website for current features, availability and pricing.",
-    "url": "",
-    "verification": "Official link and current details need verification"
+    "description": "Browser-based image editor with layers, masks, selections and support for PSD and many other file formats. No desktop installation required.",
+    "url": "https://www.photopea.com/",
+    "verification": "Official product confirmed; active.",
+    "pricing": "Free with ads; optional Premium removes ads. Current Premium price not confirmed.",
+    "sourceUrl": "https://www.photopea.com/",
+    "lastChecked": "2026-12-19"
   },
   {
-    "name": "Affinity Designer",
+    "name": "Affinity",
     "category": "Image & Design",
-    "description": "Explore Affinity Designer for image & design workflows. Check the provider's website for current features, availability and pricing.",
-    "url": "",
-    "verification": "Official link and current details need verification"
+    "description": "Professional creative design and image-editing software from Affinity, now part of Canva's creative ecosystem. Former Affinity Designer name is no longer the clearest current listing.",
+    "url": "https://www.affinity.studio/",
+    "verification": "Renamed from Affinity Designer to Affinity for current product positioning.",
+    "pricing": "Canva advertises access to Affinity; check official product page for current licensing, platform and account terms.",
+    "sourceUrl": "https://www.affinity.studio/",
+    "lastChecked": "2026-12-19"
   },
   {
     "name": "Sketch",
     "category": "Image & Design",
-    "description": "Explore Sketch for image & design workflows. Check the provider's website for current features, availability and pricing.",
-    "url": "",
-    "verification": "Official link and current details need verification"
+    "description": "Mac-focused interface design and prototyping software for product teams, with collaboration and developer handoff.",
+    "url": "https://www.sketch.com/",
+    "verification": "Official product link identified; numeric price not included because seat/billing varies.",
+    "pricing": "Paid subscription for full Mac app and collaboration; browser viewing available. Check current seat rates.",
+    "sourceUrl": "https://www.sketch.com/pricing/",
+    "lastChecked": "2026-12-19"
   },
   {
     "name": "Visme",
     "category": "Image & Design",
-    "description": "Explore Visme for image & design workflows. Check the provider's website for current features, availability and pricing.",
-    "url": "",
-    "verification": "Official link and current details need verification"
+    "description": "Visual content platform for presentations, infographics, reports, charts and branded business materials, with AI-assisted creation.",
+    "url": "https://www.visme.co/",
+    "verification": "Official product confirmed; check current pricing and export limits.",
+    "pricing": "Free limited plan; paid Starter, Pro and Enterprise plans. Current numeric prices not independently verified.",
+    "sourceUrl": "https://www.visme.co/pricing/",
+    "lastChecked": "2026-12-19"
   },
   {
     "name": "Designs.ai",
     "category": "Image & Design",
-    "description": "Explore Designs.ai for image & design workflows. Check the provider's website for current features, availability and pricing.",
-    "url": "",
-    "verification": "Official link and current details need verification"
+    "description": "AI-assisted creative suite for logos, graphics, videos, voiceovers and marketing assets. Confirm tools and export rights included in each plan.",
+    "url": "https://designs.ai/",
+    "verification": "Official domain identified; verify feature availability, pricing and commercial-use terms.",
+    "pricing": "Paid plans; current public prices and included credits not independently verified.",
+    "sourceUrl": "https://designs.ai/pricing",
+    "lastChecked": "2026-12-19"
   },
   {
     "name": "Runway",
