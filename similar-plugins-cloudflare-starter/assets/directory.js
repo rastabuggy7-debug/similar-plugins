@@ -35,8 +35,8 @@ const tools = [
     "category": "AI Assistants & Chat",
     "description": "Microsoft's AI assistant for chat, web answers, writing, image creation and Microsoft 365 productivity workflows.",
     "url": "https://copilot.microsoft.com/",
-    "verification": "Active; official product and individual pricing pages checked 2026-12-19.",
-    "pricing": "Free version available. Paid Microsoft consumer bundles vary by country; US page showed an individual plan starting at US$6.99/month. Uganda price not verified.",
+    "verification": "Active; official product and individual pricing pages checked 2026-12-19. Uganda-specific paid price not verified.",
+    "pricing": "Free version available. Paid Microsoft consumer bundles and prices vary by country; a US individual price is not a verified Uganda price. Check local Microsoft checkout.",
     "sourceUrl": "https://www.microsoft.com/en/copilot/pricing/individuals",
     "lastChecked": "2026-12-19"
   },
@@ -56,18 +56,18 @@ const tools = [
     "description": "Multi-model AI chat service for using different AI models and community-created bots in one interface.",
     "url": "https://poe.com/",
     "verification": "Active; official subscription plans page checked 2026-12-19.",
-    "pricing": "Free tier available; paid subscriptions use message-point tiers. Price varies by region and billing channel; check official subscription page.",
+    "pricing": "Free tier available; paid subscriptions use message-point tiers. Price varies by region and billing channel; check the official subscription page.",
     "sourceUrl": "https://poe.com/subscription_plans",
     "lastChecked": "2026-12-19"
   },
   {
-    "name": "Mistral Le Chat",
+    "name": "Mistral Vibe",
     "category": "AI Assistants & Chat",
-    "description": "Mistral's assistant has been renamed Vibe; it combines conversational AI, research, connected tools and coding-agent workflows.",
-    "url": "https://mistral.ai/products/vibe/",
-    "verification": "Active; renamed to Mistral Vibe; official product and pricing page checked 2026-12-19.",
-    "pricing": "Free plan; Pro US$14.99/month and Team US$24.99/user/month on the listed page, before applicable taxes. Product name is now Mistral Vibe (formerly Le Chat).",
-    "sourceUrl": "https://mistral.ai/products/vibe/",
+    "description": "Mistral's AI assistant, now branded Mistral Vibe, for conversational AI, research, connected tools and coding-agent workflows.",
+    "url": "https://chat.mistral.ai/",
+    "verification": "Active; renamed from Le Chat to Mistral Vibe. Official product and pricing pages checked 2026-12-19.",
+    "pricing": "Free plan; Pro US$14.99/month and Team US$24.99/user/month on the official pricing page. Taxes and regional prices may differ.",
+    "sourceUrl": "https://mistral.ai/pricing/",
     "lastChecked": "2026-12-19"
   },
   {
@@ -76,8 +76,8 @@ const tools = [
     "description": "Meta's assistant for questions, research, image creation and everyday tasks, integrated with Meta apps and available on web and mobile where supported.",
     "url": "https://www.meta.ai/",
     "verification": "Active; official Meta AI product and FAQ checked 2026-12-19. Availability and features vary by region.",
-    "pricing": "Free everyday use; Meta says paid access is being tested for some higher-compute features. No standard public subscription price verified.",
-    "sourceUrl": "https://ai.meta.com/meta-ai/assistant/",
+    "pricing": "Free everyday use; Meta has tested paid access for some higher-compute features. No standard public subscription price verified.",
+    "sourceUrl": "https://ai.meta.com/meta-ai/",
     "lastChecked": "2026-12-19"
   },
   {
@@ -85,19 +85,19 @@ const tools = [
     "category": "AI Assistants & Chat",
     "description": "AI search and assistant platform with web-grounded chat, research modes, model selection and specialist agents.",
     "url": "https://you.com/",
-    "verification": "Active; official product, plans and support pages checked 2026-12-19.",
-    "pricing": "Free plan; official plans page has listed Pro at US$15/month billed annually and Team at US$25/month billed annually. Confirm current checkout pricing.",
-    "sourceUrl": "https://home.you.com/plans-cyber-week",
+    "verification": "Active; official product checked 2026-12-19. Consumer subscription prices were not reliably verified; API pricing is separate.",
+    "pricing": "Free access may be available with usage limits. Check the official account checkout for current consumer subscription prices; do not confuse API prices with chat subscriptions.",
+    "sourceUrl": "https://you.com/",
     "lastChecked": "2026-12-19"
   },
   {
     "name": "Pi",
     "category": "AI Assistants & Chat",
     "description": "Inflection's personal AI assistant for conversational support, voice conversations, brainstorming, learning and everyday planning.",
-    "url": "https://pi.ai/",
-    "verification": "Active; official Pi product and help pages checked 2026-12-19.",
-    "pricing": "No public subscription price confirmed on the official product page; verify in the app for any regional offers.",
-    "sourceUrl": "https://hey.pi.ai/",
+    "url": "https://hey.pi.ai/",
+    "verification": "Active; official Pi product and support pages checked 2026-12-19.",
+    "pricing": "No public consumer subscription price confirmed on the official product pages checked. Verify any offers in the app.",
+    "sourceUrl": "https://pi.ai/support",
     "lastChecked": "2026-12-19"
   },
   {
@@ -105,8 +105,8 @@ const tools = [
     "category": "AI Assistants & Chat",
     "description": "Character-based conversational AI platform for chatting with user-created and official AI characters.",
     "url": "https://character.ai/",
-    "verification": "Active; official subscription and product announcements checked 2026-12-19.",
-    "pricing": "Free messaging tier; c.ai lite listed at US$4.99/month and c.ai+ annual plan at US$94.99/year on official pages. Regional offers may vary.",
+    "verification": "Active; official subscription page checked 2026-12-19. Plan names, offers and regional prices may vary.",
+    "pricing": "Free tier; c.ai+ annual plan listed at US$94.99/year on the official subscription page. Other offers and monthly pricing may vary by region and checkout.",
     "sourceUrl": "https://character.ai/subscribe",
     "lastChecked": "2026-12-19"
   },
@@ -115,8 +115,8 @@ const tools = [
     "category": "AI Assistants & Chat",
     "description": "Hugging Face chat interface for trying and comparing available open-source AI models. Service continuity should be checked because an earlier official notice announced a closure, while the current page is reachable.",
     "url": "https://huggingface.co/chat/",
-    "verification": "Status requires review: current page is reachable, but an official 2025 notice announced a closure. Do not label unconditionally active until confirmed.",
-    "pricing": "No separate paid plan price verified for HuggingChat; access and model availability may depend on current Hugging Face services.",
+    "verification": "Requires review: the current page may be reachable, but an earlier official notice announced a closure. Service continuity is not established; do not label Active until reconfirmed.",
+    "pricing": "No separate current subscription price verified. Availability and model access depend on the current Hugging Face service.",
     "sourceUrl": "https://huggingface.co/spaces/huggingchat/chat-ui/discussions/747",
     "lastChecked": "2026-12-19"
   },
@@ -124,9 +124,9 @@ const tools = [
     "name": "Phind",
     "category": "AI Assistants & Chat",
     "description": "AI-powered search and question-answering tool historically focused on technical and developer questions.",
-    "url": "",
-    "verification": "Not verified; official current product page and operating status not confirmed 2026-12-19.",
-    "pricing": "Not verified; current official product status and pricing could not be confirmed in this research pass.",
+    "url": "https://www.phind.com/",
+    "verification": "Unverified: current operating status and official product availability were not confirmed on 2026-12-19. Recheck before recommending.",
+    "pricing": "Current official pricing not verified. Do not display a paid price until confirmed.",
     "sourceUrl": "https://www.phind.com/",
     "lastChecked": "2026-12-19"
   },
@@ -171,12 +171,12 @@ const tools = [
     "lastChecked": "2026-12-19"
   },
   {
-    "name": "DuckDuckGo AI Chat",
+    "name": "Duck.ai",
     "category": "AI Assistants & Chat",
-    "description": "Now called Duck.ai: privacy-focused chat with third-party AI models, with conversations anonymized by DuckDuckGo.",
+    "description": "DuckDuckGo's privacy-focused AI chat service for using selected third-party models, with privacy protections built into the experience.",
     "url": "https://duck.ai/",
-    "verification": "Active; product name and included models checked on official DuckDuckGo help pages 2026-12-19.",
-    "pricing": "Free model access; additional models are included with DuckDuckGo Plus and Pro subscriptions. US subscription prices are US$9.99/month and US$19.99/month, bundled with other services.",
+    "verification": "Active; current product name is Duck.ai. Official DuckDuckGo help page checked 2026-12-19.",
+    "pricing": "Free model access is available. Additional models are included with DuckDuckGo subscription bundles; prices and availability vary by country. Check official checkout.",
     "sourceUrl": "https://duckduckgo.com/duckduckgo-help-pages/duckai",
     "lastChecked": "2026-12-19"
   },
@@ -185,9 +185,9 @@ const tools = [
     "category": "AI Assistants & Chat",
     "description": "Moonshot AI assistant with web search, deep reasoning, multimodal input and long-context conversations.",
     "url": "https://www.kimi.com/",
-    "verification": "Active; official Kimi help centre product overview checked 2026-12-19.",
-    "pricing": "No standard consumer subscription price confirmed in the official overview checked; verify current in-app or regional offers.",
-    "sourceUrl": "https://www.kimi.com/en/help/new-user-guide/overview",
+    "verification": "Active; official international membership pricing page checked 2026-12-19. Annual plans are billed upfront and regional eligibility may vary.",
+    "pricing": "International plans listed: Plus US$19/month or US$180/year; Pro US$39/month or US$372/year; Max US$99/month or US$948/year; Ultra US$199/month or US$1,908/year. Annual totals are charged upfront; confirm availability in your region.",
+    "sourceUrl": "https://www.kimi.ai/help/membership/membership-pricing",
     "lastChecked": "2026-12-19"
   },
   {
@@ -195,8 +195,8 @@ const tools = [
     "category": "AI Assistants & Chat",
     "description": "Alternate name for Qwen/Tongyi Qianwen, the same Alibaba AI assistant listed above. This is a duplicate directory entry and should eventually be merged into Qwen Chat.",
     "url": "https://qwen.ai/",
-    "verification": "Active product; duplicate alias confirmed on official Qwen pages 2026-12-19. Recommend merging with Qwen Chat.",
-    "pricing": "Free to use on the official Qwen product page; API usage is separate. Duplicate of Qwen Chat, not a separate product listing.",
+    "verification": "Duplicate alias of Qwen Chat (Tongyi Qianwen), not a separate product. Merge this entry into Qwen Chat or replace it with a distinct tool to avoid duplicate listings.",
+    "pricing": "Duplicate of Qwen Chat; do not count or present as a separate product.",
     "sourceUrl": "https://qwen.ai/",
     "lastChecked": "2026-12-19"
   },
@@ -205,8 +205,8 @@ const tools = [
     "category": "AI Assistants & Chat",
     "description": "Reka is currently positioned as an AI research lab and enterprise model, video and data infrastructure provider, rather than a general-purpose consumer chat assistant.",
     "url": "https://reka.ai/",
-    "verification": "Active company and AI platform; category fit changed. Official site checked 2026-12-19.",
-    "pricing": "No public consumer chat pricing; enterprise and API access are demo/contact-led.",
+    "verification": "Active AI company and platform; category fit needs review because the current offering is primarily research, models and enterprise infrastructure rather than a general consumer chat assistant.",
+    "pricing": "No public consumer chat subscription price verified; enterprise and API access are contact-led.",
     "sourceUrl": "https://reka.ai/",
     "lastChecked": "2026-12-19"
   },
@@ -235,18 +235,18 @@ const tools = [
     "category": "AI Assistants & Chat",
     "description": "Google-powered learning helper that provides visual explanations and learning resources across school subjects.",
     "url": "https://socratic.com/",
-    "verification": "Official Socratic website is reachable; current app availability and support status not fully confirmed 2026-12-19.",
-    "pricing": "No public price listed on the official Socratic page checked; app and regional availability should be verified before use.",
+    "verification": "Official website is reachable, but current app availability and support status are not fully confirmed. Mark as needs review rather than unconditionally Active.",
+    "pricing": "No current public price verified. Check app availability and regional support before recommending.",
     "sourceUrl": "https://socratic.com/",
     "lastChecked": "2026-12-19"
   },
   {
-    "name": "Elicit Assistant",
+    "name": "Elicit",
     "category": "AI Assistants & Chat",
-    "description": "Elicit's AI research assistant for searching academic literature, synthesizing evidence, reviewing papers and producing cited research outputs.",
+    "description": "AI research assistant for searching academic literature, synthesizing evidence, reviewing papers and producing cited research outputs.",
     "url": "https://elicit.com/",
-    "verification": "Active; current product positioning is Elicit Research Agent; official product and pricing pages checked 2026-12-19.",
-    "pricing": "Basic free; Plus US$11/user/month, Pro US$39/user/month and Scale US$89/user/month on annual billing as listed on the official pricing page. Enterprise custom.",
+    "verification": "Active; current product is positioned as Elicit Research Agent. Official product and pricing pages checked 2026-12-19.",
+    "pricing": "Basic free; Plus US$11/user/month, Pro US$39/user/month and Scale US$89/user/month on annual billing as listed by Elicit. Enterprise pricing is custom.",
     "sourceUrl": "https://elicit.com/pricing",
     "lastChecked": "2026-12-19"
   },
@@ -256,7 +256,7 @@ const tools = [
     "description": "All-in-one AI assistant combining multiple models for chat, writing, translation, research, document and browser tasks.",
     "url": "https://monica.im/en",
     "verification": "Active; official product and pricing pages checked 2026-12-19.",
-    "pricing": "Free tier; official pricing page lists Pro about US$8.30/month, Max about US$16.60/month and Ultra about US$82.90/month with annual billing. Promotional prices can change.",
+    "pricing": "Free tier; official pricing page lists annual-billing monthly equivalents of about US$8.30 (Pro), US$16.60 (Max) and US$82.90 (Ultra). Prices and promotions can change; check checkout.",
     "sourceUrl": "https://monica.im/pricing",
     "lastChecked": "2026-12-19"
   },
@@ -266,7 +266,7 @@ const tools = [
     "description": "Document-focused AI chat tool for asking questions about PDFs and other supported files, summarizing documents and tracing answers to source passages.",
     "url": "https://www.chatpdf.com/",
     "verification": "Active; official product and FAQ checked 2026-12-19.",
-    "pricing": "Free plan allows limited daily document analysis; ChatPDF Plus is available, but a current numeric price was not confirmed on the official page checked.",
+    "pricing": "Free plan allows analysis of up to 2 documents per day; Plus offers unlimited document analysis. A current numeric Plus price was not confirmed on the official site.",
     "sourceUrl": "https://www.chatpdf.com/",
     "lastChecked": "2026-12-19"
   },
@@ -276,7 +276,7 @@ const tools = [
     "description": "AI document assistant for chatting with, summarizing and extracting information from PDFs; also offers a website chatbot trained on supplied sources.",
     "url": "https://askyourpdf.com/",
     "verification": "Active; official product and pricing pages checked 2026-12-19.",
-    "pricing": "Free plan; Premium US$11.99/month and Pro US$14.99/month with annual billing on the official pricing page; Enterprise custom.",
+    "pricing": "Free plan; Premium US$11.99/month and Pro US$14.99/month with annual billing. Monthly billing is listed at US$14.99 (Premium) and US$19.99 (Pro); Enterprise custom. Confirm checkout terms.",
     "sourceUrl": "https://askyourpdf.com/pricing",
     "lastChecked": "2026-12-19"
   },
@@ -286,7 +286,7 @@ const tools = [
     "description": "AI coding and developer assistant with chat, code generation, model access and agent-oriented developer tools.",
     "url": "https://www.blackbox.ai/",
     "verification": "Active; official product and pricing pages checked 2026-12-19.",
-    "pricing": "Enterprise pricing is custom and usage-based; standard consumer plan pricing was not verified in this research pass.",
+    "pricing": "Official pricing information includes enterprise token-based/custom arrangements; a standard consumer subscription price was not reliably confirmed. Check the current pricing page.",
     "sourceUrl": "https://www.blackbox.ai/pricing",
     "lastChecked": "2026-12-19"
   },
@@ -296,7 +296,7 @@ const tools = [
     "description": "Multi-model AI chat interface for using different language models, with web search and conversation tools.",
     "url": "https://t3.chat/",
     "verification": "Active; official FAQ and terms pages checked 2026-12-19.",
-    "pricing": "Free use is available up to stated usage limits; extra resources may require payment. Current numeric prices are shown in account settings and were not verified publicly.",
+    "pricing": "Current numeric subscription pricing was not verified from the official FAQ. Check the live plan/checkout page before displaying a price.",
     "sourceUrl": "https://t3.chat/faq",
     "lastChecked": "2026-12-19"
   },
