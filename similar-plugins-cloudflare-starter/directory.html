@@ -1,61 +1,21 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Search and compare AI tools by task and category. Check current details with official providers.">
-  <meta name="theme-color" content="#101426">
-  <title>Explore AI Tools — Similar Plugins</title>
-  <link rel="stylesheet" href="/assets/styles.css">
-  <link rel="stylesheet" href="/assets/directory.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Explore AI Tools | Similar Plugins</title>
+<link rel="stylesheet" href="/assets/directory.css">
 </head>
 <body>
-<header class="topbar">
-  <a class="brand" href="/" aria-label="Similar Plugins home"><span class="brand-mark">S</span><span>Similar<span class="brand-light">Plugins</span></span></a>
-  <nav aria-label="Main navigation">
-    <a href="/">Home</a><a href="/directory.html" aria-current="page">Explore tools</a><a href="/#compare">Compare</a><a href="/#guides">Guides</a>
-  </nav>
-  <a class="button button-small" href="#tool-list">Find a tool <span aria-hidden="true">↗</span></a>
-</header>
-<main class="directory-main">
-  <section class="directory-hero">
-    <p class="eyebrow">SIMILAR PLUGINS DIRECTORY</p>
-    <h1>Find an AI tool for <span class="gradient-text">your next task.</span></h1>
-    <p class="muted">Search a starter collection of AI products. Listings link to official provider websites; pricing and features can change, so verify details before choosing.</p>
-    <div class="directory-controls">
-      <label class="sr-only" for="tool-search">Search tools</label>
-      <input id="tool-search" class="field" type="search" placeholder="Search tools, tasks or providers…">
-      <label class="sr-only" for="tool-category">Filter by category</label>
-      <select id="tool-category" class="field">
-        <option value="all">All categories</option>
-        <option value="AI assistant">AI assistants</option>
-        <option value="Research">Research</option>
-        <option value="Development">Development</option>
-        <option value="Creative">Creative</option>
-        <option value="Automation">Automation</option>
-      </select>
-    </div>
-    <div class="directory-meta"><span><strong id="tool-count">8</strong> listings shown</span><span>Starter directory · details not independently audited yet</span></div>
-  </section>
-  <section id="tool-list" class="tool-grid" aria-live="polite"></section>
-  <p id="tool-empty" class="empty-state" hidden>No tools match that search. Try a different keyword or category.</p>
-  <section class="compare-builder">
-    <div>
-      <p class="eyebrow">SIDE-BY-SIDE COMPARISON</p>
-      <h2>Compare up to three tools</h2>
-      <p class="muted">This first version compares directory metadata and official provider links. It does not invent prices, ratings or feature scores.</p>
-    </div>
-    <div id="compare-selection" class="compare-selection">No tools selected yet.</div>
-    <button class="button" id="compare-selected" type="button" disabled>Compare selected tools</button>
-    <div id="compare-results" class="compare-results" hidden></div>
-  </section>
-  <p class="directory-disclaimer">Information status: these are starter listings, not endorsements. Similar Plugins has not yet verified current pricing, availability, integrations, feature limits or regional access. Check each provider's official website.</p>
+<header class="top"><a class="brand" href="/">SIMILAR PLUGINS</a><nav><a href="/">Home</a><a class="active" href="/directory.html">Directory</a><a href="/#about">About</a></nav></header>
+<main class="wrap">
+<section class="hero"><p class="eyebrow">DISCOVER • FILTER • COMPARE</p><h1>Find the right tools for the work.</h1><p class="sub">Explore a starter directory of 300 tools across 10 categories. Listings are discovery leads, not endorsements.</p>
+<div class="searchrow"><input id="search" type="search" placeholder="Search tools, tasks or keywords…" aria-label="Search tools"><select id="category" aria-label="Filter by category"><option value="">All categories</option></select><button id="clear" type="button">Clear</button></div>
+<div class="stats"><strong id="count">300</strong><span>tools in this directory</span><span>•</span><span>10 categories</span></div></section>
+<section class="toolbar"><div><h2>Explore tools</h2><p>Choose up to three tools to compare.</p></div><button id="compare" disabled>Compare selected (<span id="selectedCount">0</span>)</button></section>
+<div id="grid" class="grid" aria-live="polite"></div>
+<section id="comparison" class="comparison hidden"><div class="comparehead"><h2>Side-by-side comparison</h2><button id="closeCompare" type="button">Close</button></div><div id="compareTable"></div></section>
+<p class="note">Accuracy note: These are 300 discovery listings. Features, pricing, availability, ownership and official URLs have not been independently verified in this starter release. Similar Plugins does not endorse or rank these providers. Confirm details directly with each provider before relying on them.</p>
 </main>
-<footer id="about">
-  <div class="footer-main"><a class="brand" href="/"><span class="brand-mark">S</span><span>Similar<span class="brand-light">Plugins</span></span></a><p>Discover, compare and understand AI tools with confidence.</p></div>
-  <div class="footer-links"><a href="/">Home</a><a href="/#compare">Methodology</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="mailto:kyamanywaderick@gmail.com">Contact</a></div>
-  <div class="footer-bottom"><span>© <span id="year"></span> Similar Plugins</span><span>Always confirm product details with the provider.</span></div>
-</footer>
-<script src="/assets/directory.js" defer></script>
-</body>
-</html>
+<footer>© Similar Plugins • Independent discovery directory</footer>
+<script src="/assets/directory.js"></script>
+</body></html>
